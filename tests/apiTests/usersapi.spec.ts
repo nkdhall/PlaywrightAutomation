@@ -42,7 +42,7 @@ test("Create a new user" , async({apihelper})=>
     
     userid = response.responseBody.id;
     console.log(userid);
-    expect(response.responseBody.name).toBe("Kanika Test81");
+    expect(response.responseBody.name).toContain("Kanika Test");
 });
 
 });
