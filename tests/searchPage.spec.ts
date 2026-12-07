@@ -31,9 +31,9 @@ test ("Verify clicking on product lands to product info page" , async ({sp,hp,pa
 {
 
     await hp.dosearch("macbook");
-    await sp.clickProduct("MacBook");
+    await sp.clickProduct("MacBook Air");
 
-    expect(page).toHaveTitle("Search - macbook");
+    expect(page).toHaveTitle("MacBook Air");
     
 
 

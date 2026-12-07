@@ -28,8 +28,8 @@ let userid;
 test("Create a new user" , async({apihelper})=> 
 {
     let userdata ={
-        "name": "Kanika Test81",
-        "email": "kani987@gmail.com",
+        "name": `Kanika Test${Date.now()}`,
+        "email": `testkanika${Date.now()}@gmail.com`,
         "status": "active",
         "gender": "female"
     }
